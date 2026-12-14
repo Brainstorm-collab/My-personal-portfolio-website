@@ -26,10 +26,11 @@ const About = () => {
       location: 'Hyderabad, India',
       period: 'Feb 2026 — Present',
       points: [
-        'Architected and built a self-service, multi-tenant analytics dashboard, my main project, integrated into the company platform as a Webpack Module Federation remote with per-tenant data isolation.',
+        'Architected and built a self-service, multi-tenant analytics dashboard end to end, a core feature of the company\'s MAC platform available to every product on it (LMS, HRMS, ERP), embedded as a Webpack Module Federation remote with per-tenant data isolation.',
         'Built a no-code query builder so non-technical users create live charts without SQL, with a drag-and-drop designer, multiple chart types, column whitelisting, and UI-driven joins.',
-        'Integrated an AI natural-language layer with RAG pipelines and agentic workflows (a LangChain data dictionary and a tool-calling SQL agent, built with the team), and owned the stateless orchestration across React, Node/Express, and Postgres.',
+        'Built an AI natural-language layer with two agents (a LangChain data dictionary agent and a tool-calling SQL report agent that reads the schema, runs SQL and self-corrects), plus the orchestration across React, Node/Express, and Postgres.',
         'Designed clean REST APIs and modular NestJS services, with secure authentication via Keycloak and JWT for multi-tenant isolation.',
+        'Built a US healthcare risk-adjustment platform from scratch: screens, backend, database and role-based access for project admin, scheduling, chart retrieval and coding workflows (AI engine in progress).',
       ],
     },
     {
@@ -49,7 +50,7 @@ const About = () => {
     school: 'Bharath Institute of Higher Education and Research',
     location: 'Chennai, India',
     period: '2022 — 2026',
-    detail: 'CGPA: 8.1 / 10',
+    detail: 'CGPA: 7.5 / 10',
   };
 
   return (
@@ -80,7 +81,7 @@ const About = () => {
               the full stack around them.
             </p>
             <p className="text-lg sm:text-xl text-gray-700 dark:text-gray-300 leading-relaxed">
-              I design and integrate RAG pipelines, LLM agentic workflows, and stateless
+              I design and integrate LLM agents, tool calling, text-to-SQL, and stateless
               orchestration that connect language models to real business data, then build the rest
               of the product across React, Next.js, NestJS, Node.js, and Postgres with clean REST
               APIs. I care most about API design, orchestration, authentication, and performance. On
@@ -88,7 +89,7 @@ const About = () => {
               optimization, and request batching.
             </p>
             <p className="text-lg sm:text-xl text-gray-700 dark:text-gray-300 leading-relaxed">
-              Outside of work I solve problems on CodeChef (3-star as brainstorm_69, 1600+ solved)
+              Outside of work I solve problems on CodeChef (3-star as brainstorm_69, 3,000+ solved)
               and build side projects to try out tools I don't use day-to-day.
             </p>
           </motion.div>

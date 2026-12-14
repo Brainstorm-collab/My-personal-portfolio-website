@@ -29,7 +29,6 @@ const Skills = () => {
     {
       title: 'AI / LLM',
       skills: [
-        'RAG pipelines',
         'Tool/function calling',
         'Agentic workflows',
         'Prompt engineering',
@@ -92,7 +91,7 @@ const Skills = () => {
             variants={itemVariants}
             className="text-base sm:text-lg text-gray-600 dark:text-gray-400 italic mb-14 sm:mb-16 max-w-3xl leading-relaxed"
           >
-            My core stack is Next.js, NestJS, and Postgres with TypeScript, plus an AI layer built on LangChain, RAG, and agentic workflows.
+            My core stack is Next.js, NestJS, and Postgres with TypeScript, plus an AI layer built on LangChain, tool calling, and agentic workflows.
           </motion.p>
 
           {/* Categorized list */}

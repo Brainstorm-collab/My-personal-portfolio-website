@@ -60,7 +60,7 @@ const Hero = () => {
             className="text-lg sm:text-xl text-gray-700 dark:text-gray-300 leading-relaxed max-w-2xl mb-10"
           >
             I build AI-powered, multi-tenant systems with{' '}
-            <span className="text-theme-primary font-semibold">RAG pipelines</span>,{' '}
+            <span className="text-theme-primary font-semibold">LLM agents</span>,{' '}
             <span className="text-theme-primary font-semibold">agentic workflows</span>, and{' '}
             <span className="text-theme-primary font-semibold">LangChain</span>, then build the full
             stack around them with NestJS, Next.js, and Postgres. The parts I care about most are API

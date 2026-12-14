@@ -7,7 +7,7 @@ const Footer = () => {
   const socials = [
     { icon: Github, href: 'https://github.com/Brainstorm-collab', label: 'GitHub' },
     { icon: Linkedin, href: 'https://www.linkedin.com/in/eesaan-gali-11o42k5', label: 'LinkedIn' },
-    { icon: Mail, href: 'mailto:galieesaan@gmail.com', label: 'Email' },
+    { icon: Mail, href: 'mailto:eesaangali@gmail.com', label: 'Email' },
   ];
 
   return (

@@ -12,7 +12,7 @@ I'm **Gali Eesaan**, a passionate Computer Science student at Bharath Institute 
 
 ### 🏆 Key Achievements & Recognition
 - **Competitive Programming Excellence:** Solved **2700+** problems on CodeChef with a **250+** day coding streak, demonstrating exceptional algorithmic thinking and problem-solving skills
-- **Academic Excellence:** Maintaining **8.1/10 CGPA** in Computer Science & Engineering
+- **Academic Excellence:** Maintaining **7.5/10 CGPA** in Computer Science & Engineering
 - **JEE Mains Achievement:** Scored **88.04 percentile** (All India Rank: 15,411 out of 1.2M+ candidates)
 - **Perfect Academic Record:** **10/10 GPA** in 10th grade (SSC)
 - **Multiple Certifications:** Earned certifications in Python Problem Solving, Data Structures & Algorithms, Web Development, and more

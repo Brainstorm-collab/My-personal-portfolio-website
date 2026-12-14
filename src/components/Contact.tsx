@@ -76,13 +76,13 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email",
-      value: "galieesaan@gmail.com",
-      href: "mailto:galieesaan@gmail.com"
+      value: "eesaangali@gmail.com",
+      href: "mailto:eesaangali@gmail.com"
     },
     {
       icon: MapPin,
       title: "Location",
-      value: "Nallejerlla, A.P, India",
+      value: "Nallajerla, A.P, India",
       href: "https://www.google.com/maps/place/Nallajerla,+Andhra+Pradesh+534112/@16.9441674,81.3918278,14z/data=!4m15!1m8!3m7!1s0x3a3651be34e7d45d:0xa1014457c3240a0a!2sNallajerla,+Andhra+Pradesh+534112!3b1!8m2!3d16.9475376!4d81.4072346!16s%2Fm%2F02rblr7!3m5!1s0x3a3651be34e7d45d:0xa1014457c3240a0a!8m2!3d16.9475376!4d81.4072346!16s%2Fm%2F02rblr7?entry=ttu&g_ep=EgoyMDI1MDczMC4wIKXMDSoASAFQAw%3D%3D"
     },
     {

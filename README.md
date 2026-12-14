@@ -169,7 +169,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 ## 📞 Contact
 
 **Eesaan G**
-- Email: galieesaan@gmail.com
+- Email: eesaangali@gmail.com
 - LinkedIn: [Eesaan G - LinkedIn](https://www.linkedin.com/in/eesaan-gali-11o42k5)
 - GitHub: [Brainstorm-collab](https://github.com/Brainstorm-collab)
 
